@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "数据中心招采商机雷达"
+display_name_en: "Data Center Procurement Radar"
+short_description: "发现数据中心线索并按原文核验"
+description: "查询数据中心招采公告，区分建设、设备采购及运维；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $data-center-procurement-radar 查找数据中心招采线索，按公告核验业务和采购范围。"
+examples_zh:
+  - "查全国近30天数据中心采购公告，先看第1页。"
+  - "查江苏数据中心项目，区分建设、设备采购和运维服务。"
+  - "分析近6个月数据中心采购公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide data center procurement notices from the past 30 days, starting with page one."
+  - "Find data center projects in Jiangsu, distinguishing construction, equipment supply and operations."
+  - "Analyze the regional distribution of data center procurement notices over six months, stating sample limits."
+interface:
+  display_name: "数据中心招采商机雷达"
+  short_description: "发现数据中心线索并按原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $data-center-procurement-radar 查找数据中心招采线索。"
